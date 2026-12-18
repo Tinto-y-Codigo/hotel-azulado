@@ -2,4 +2,4 @@
 
 Brochure interactivo con la propuesta de nueva página web para Hotel Azulado, en Jericó, Antioquia: diagnóstico de la web actual, motor de reservas de prueba, animaciones e inversión.
 
-Ver en línea: https://bayronlondonoc.github.io/hotel-azulado/
+Ver en línea: https://tinto-y-codigo.github.io/hotel-azulado/
